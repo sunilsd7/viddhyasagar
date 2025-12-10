@@ -1,0 +1,120 @@
+/* style.css */
+
+nav{
+    background-color:rgb(30, 247, 14);
+    position:absolute;
+}
+footer {
+    font-size: 14px;
+    background-color: pink;     
+}
+/* style.css */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    width: 90%;
+    height: 90%;
+    border: 1px solid #ccc;
+    transition: transform 0.3s ease;
+    border-radius: 3rem;
+}
+
+
+
+.service {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.service img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    transition: transform 0.3s ease;
+    border-radius: 2rem;
+}
+
+
+
+
+.banner {
+ background: linear-gradient(rgba(0, 0,0, 0.1),rgba(0, 0, 0, 0.1)) ,url(image/schol.jpg);
+ width: 100%;
+ height: 80vh;
+ background-position: center;
+ border-radius: 3rem;
+ }
+ .heading
+ {
+    text-overflow: none;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ .text-goals{
+    text-align: left;
+    padding-right: 4rem;
+    margin-top: 10rem;
+ }
+ .home-text{
+    text-align: left;
+    text-align: center;
+    margin: 3rem;
+ }
+ .message-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .message-text {
+    flex: 1;
+    padding-right: 20px;
+  }
+  .principal-photo {
+    flex: 1;
+    text-align: right;
+    
+  }
+  .principal-photo img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15rem;
+  }
+
+
+  @media (max-width: 768px) {
+    .message-container {
+      flex-direction: column-reverse;
+    }
+    .message-text,
+    .principal-photo {
+      text-align: center;
+      padding: 10px;
+    }
+  }   
+  .pmessage{
+    background-color: cadetblue;
+    padding: 1rem;
+  }
+
+  .contact-map-container {
+    margin-top: 20px;
+    display:flex;
+  }
+  .map-responsive {
+    overflow: hidden;
+    padding-bottom: 56.25%;
+    position: relative;
+    height: 0;
+  }
+  .map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 80%;
+    position: absolute;
+  }
